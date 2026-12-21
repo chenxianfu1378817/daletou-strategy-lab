@@ -1,29 +1,29 @@
 {
   "version": "1.1.0",
-  "generatedAt": "2026-12-19T18:49:00.989214+00:00",
+  "generatedAt": "2026-12-21T22:11:15.048147+00:00",
   "source": "China Sports Lottery official gateway",
   "latest": {
-    "issue": "26145",
-    "drawDate": "2026-12-19",
+    "issue": "26146",
+    "drawDate": "2026-12-21",
     "front": [
-      13,
-      16,
-      17,
-      25,
-      29
+      2,
+      11,
+      15,
+      21,
+      25
     ],
     "back": [
-      1,
-      10
+      2,
+      12
     ],
     "jackpotAfter": null,
     "ruleVersion": "rule_2026_26014",
     "verified": true
   },
   "history": {
-    "count": 1163,
+    "count": 1164,
     "firstIssue": "19019",
-    "lastIssue": "26145"
+    "lastIssue": "26146"
   },
   "recommendation": {
     "issue": "26146",
@@ -35,12 +35,13 @@
     "betType": "不投注",
     "reasons": [
       "Locked Holdout尚未通过一次性验收",
-      "Forward Paper Test尚无可计算ROI"
+      "Forward Paper Test尚无可计算ROI",
+      "正式推荐与最新已验证开奖期不匹配"
     ],
     "uncertainty": 1.0,
     "numbers": [],
     "evidence": {
-      "status": "INSUFFICIENT",
+      "status": "STALE",
       "bet_eligible": false,
       "source_issue": "26145",
       "generated_at": "2026-12-19T18:48:55.057985+00:00",
@@ -57,7 +58,8 @@
       "random_seed_count": 1000,
       "problems": [
         "Locked Holdout尚未通过一次性验收",
-        "Forward Paper Test尚无可计算ROI"
+        "Forward Paper Test尚无可计算ROI",
+        "正式推荐与最新已验证开奖期不匹配"
       ]
     },
     "plans": {
@@ -74,6 +76,7 @@
           "actual_cost": 0,
           "unused_budget": 0,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -95,6 +98,7 @@
           "actual_cost": 0,
           "unused_budget": 0,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -116,6 +120,7 @@
           "actual_cost": 0,
           "unused_budget": 0,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -137,6 +142,7 @@
           "actual_cost": 0,
           "unused_budget": 0,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -160,6 +166,7 @@
           "actual_cost": 0,
           "unused_budget": 20,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -301,6 +308,7 @@
           "actual_cost": 0,
           "unused_budget": 20,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -442,6 +450,7 @@
           "actual_cost": 0,
           "unused_budget": 20,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -583,6 +592,7 @@
           "actual_cost": 0,
           "unused_budget": 20,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -726,6 +736,7 @@
           "actual_cost": 0,
           "unused_budget": 30,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -877,6 +888,7 @@
           "actual_cost": 0,
           "unused_budget": 30,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -1028,6 +1040,7 @@
           "actual_cost": 0,
           "unused_budget": 30,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -1179,6 +1192,7 @@
           "actual_cost": 0,
           "unused_budget": 30,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -1332,6 +1346,7 @@
           "actual_cost": 0,
           "unused_budget": 40,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -1505,6 +1520,7 @@
           "actual_cost": 0,
           "unused_budget": 40,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -1678,6 +1694,7 @@
           "actual_cost": 0,
           "unused_budget": 40,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -1851,6 +1868,7 @@
           "actual_cost": 0,
           "unused_budget": 40,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -2026,6 +2044,7 @@
           "actual_cost": 0,
           "unused_budget": 50,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -2212,6 +2231,7 @@
           "actual_cost": 0,
           "unused_budget": 50,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -2398,6 +2418,7 @@
           "actual_cost": 0,
           "unused_budget": 50,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -2584,6 +2605,7 @@
           "actual_cost": 0,
           "unused_budget": 50,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -2772,6 +2794,7 @@
           "actual_cost": 0,
           "unused_budget": 60,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -2968,6 +2991,7 @@
           "actual_cost": 0,
           "unused_budget": 60,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -3164,6 +3188,7 @@
           "actual_cost": 0,
           "unused_budget": 60,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -3360,6 +3385,7 @@
           "actual_cost": 0,
           "unused_budget": 60,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -3558,6 +3584,7 @@
           "actual_cost": 0,
           "unused_budget": 70,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -3764,6 +3791,7 @@
           "actual_cost": 0,
           "unused_budget": 70,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -3970,6 +3998,7 @@
           "actual_cost": 0,
           "unused_budget": 70,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -4176,6 +4205,7 @@
           "actual_cost": 0,
           "unused_budget": 70,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -4384,6 +4414,7 @@
           "actual_cost": 0,
           "unused_budget": 80,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -4615,6 +4646,7 @@
           "actual_cost": 0,
           "unused_budget": 80,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -4846,6 +4878,7 @@
           "actual_cost": 0,
           "unused_budget": 80,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -5077,6 +5110,7 @@
           "actual_cost": 0,
           "unused_budget": 80,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -5310,6 +5344,7 @@
           "actual_cost": 0,
           "unused_budget": 90,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -5551,6 +5586,7 @@
           "actual_cost": 0,
           "unused_budget": 90,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -5792,6 +5828,7 @@
           "actual_cost": 0,
           "unused_budget": 90,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -6033,6 +6070,7 @@
           "actual_cost": 0,
           "unused_budget": 90,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -6276,6 +6314,7 @@
           "actual_cost": 0,
           "unused_budget": 100,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -6527,6 +6566,7 @@
           "actual_cost": 0,
           "unused_budget": 100,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -6778,6 +6818,7 @@
           "actual_cost": 0,
           "unused_budget": 100,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -7029,6 +7070,7 @@
           "actual_cost": 0,
           "unused_budget": 100,
           "reasons": [
+            "Evidence或正式推荐已过期",
             "Evidence状态为INSUFFICIENT，不满足BET条件",
             "Locked Holdout尚未通过一次性验收",
             "Forward Paper Test尚无可计算ROI",
@@ -7677,6 +7719,6 @@
     "validation": "PASS",
     "holdout": "LOCKED_UNEVALUATED",
     "forward": "34 settled periods",
-    "evidence": "INSUFFICIENT"
+    "evidence": "STALE"
   }
 }
